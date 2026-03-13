@@ -5,22 +5,25 @@
     margin: 0 auto;
     overflow: hidden;
     position: relative;
+   
+    
+    
 
 }
 
 .bg{
     position: absolute;
-    top: -2px;
+    top: 2px;
     margin-top: 75px;
     padding-right:100px;
     right: 0;
-    z-index: -1;
+    z-index: 1;
     object-fit: cover;
-    height:100vh;
+    height:90vh;
 }
 
 .introcontent{
-    height: 75vh;
+    height: 90vh;
     width: 100vw;
     padding: 1rem;
     font-size: 3rem;
@@ -28,6 +31,7 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
+    
 }
 
 .hello{
@@ -41,7 +45,7 @@
 
 .intropara{
     font-size: medium;
-    font-weight: 100;
+    font-weight: 300;
 }
 
 .btn{
@@ -53,6 +57,37 @@
 }
 
 .btnImg{
+    background-color: rgb(147, 144, 144);
     margin: 0 0.25rem;
     height: 1rem;
+    z-index: 2;
+}
+
+@media screen and (max-width:840px) {
+    .bg{
+        right:-10vw
+    }
+
+    .introcontent{
+        font-size: 10vw;
+    }
+
+    .hello{
+        font-size: 4.5vw
+    }
+}
+
+
+@media screen and (max-width :480px){
+    .bg{
+        right:-20vw;
+    }
+
+    .introcontent{
+        font-size: 10vw;
+    }
+
+    .hello{
+        font-size: 4.5vw
+    }
 }

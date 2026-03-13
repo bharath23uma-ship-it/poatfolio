@@ -1,0 +1,63 @@
+#works{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+
+}
+
+.workstitle{
+    margin: 1rem 0;
+    font-size: 3rem;
+}
+
+.worksdesc{
+    font-weight: 300;
+    font-size: 1rem;
+    max-width: 48rem;
+}
+.worksimgs{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+
+    
+    
+    
+}
+
+.portfolio-project{
+    display: flex;
+    flex-wrap: wrap;
+    width:70%;
+    justify-content: center;
+}
+
+
+.worksimg{
+    object-fit: cover;
+    height: 20rem;
+    margin:0.5rem ;
+
+}
+.workbtn{
+    padding: 0.5rem 2.5rem;
+    border: 2px solid rgb(130, 122, 122);
+    border-radius: 2rem;
+    background: rgb(130, 122, 122);
+    font-size: 1rem;
+    margin: 20px 650px;
+}
+
+@media screen and (max-width:585px) {
+    .worksimg{
+        height: 48vw;
+
+    }
+}
+
+
+.work-con{
+    display: flex;
+    justify-content: center;
+}

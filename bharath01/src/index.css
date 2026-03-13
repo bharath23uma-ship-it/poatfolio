@@ -6,13 +6,12 @@
   text-decoration: none;
   background: transparent;
   box-sizing: border-box;
-  font-family: 'poppins';
+  font-family: 'poppins', sans-serif;
 
 }
 
-.body{
-  background-color: rgb(30, 30, 30);
+*{
+  background-color:black;
   color:white ;
-  overflow-y: scroll;
-  overflow: hidden;
+
 }
